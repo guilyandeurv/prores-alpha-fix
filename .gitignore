@@ -1,0 +1,11 @@
+# Converted output
+*_alpha.mov
+*_alpha_hd.mov
+
+# Test media
+*.mp4
+*.mov
+!docs/*.mov
+
+# macOS
+.DS_Store
